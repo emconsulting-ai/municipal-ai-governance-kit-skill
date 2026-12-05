@@ -1,0 +1,6 @@
+id,uso,secretaria,ferramenta,dados,impacto,autonomia,escala,fornecedor,gatilho
+U01,Rascunho de ofícios e memorandos,Administração,Assistente de IA institucional,1,0,0,2,0,
+U02,Chatbot de dúvidas sobre IPTU no site,Fazenda,Chatbot contratado,2,1,1,3,1,
+U03,Triagem de pedidos de benefício eventual,Assistência Social,Modelo de classificação,3,3,3,2,1,
+U04,Resumo de atas do conselho municipal,Governo,Conta pessoal de servidor,1,0,0,1,3,
+U05,Câmeras com reconhecimento facial em praça,Segurança,Fornecedor fictício,3,3,3,3,1,biometria_tempo_real
